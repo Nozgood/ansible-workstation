@@ -1,0 +1,6 @@
+- name: neovim installation
+  hosts: localhost
+  connection: local
+  become: true # play roles as sudo
+  roles:
+    - ansible-neovim
